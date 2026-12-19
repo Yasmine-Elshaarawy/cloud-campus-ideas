@@ -9,3 +9,7 @@ We also practiced reviewing each other's work and merging changes into the main 
 Both team members contributed to the project and shared responsibilities.
 
 This experience improved our teamwork and understanding of version control.
+
+## Individual Contributions
+
+Each team member contributed to organizing the project files and practicing GitHub collaboration.
